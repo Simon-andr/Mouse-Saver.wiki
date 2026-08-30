@@ -14,7 +14,6 @@ The Mouse Saver roadmap contains planned improvements and future ideas.
 - [ ] Windows support
 - [ ] Additional installation formats
 - [ ] More configuration options
-- [ ] Keyboard shortcuts
 - [ ] Improved multi-monitor support
 - [ ] Additional creator-focused features
 - [ ] Improved documentation
