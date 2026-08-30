@@ -1,6 +1,6 @@
-# Mouse Saver
+# 🖱️ Mouse Saver
 
-### 📖 Documentation
+## 📖 Documentation
 
 * [[Home]]
 * [[Getting Started]]
@@ -11,18 +11,18 @@
 * [[Keyboard Shortcuts]]
 * [[Supported Systems]]
 
-### 🛠️ Help
+## 🛠️ Help
 
 * [[Troubleshooting]]
 * [[FAQ]]
 
-### 👨‍💻 Development
+## 👨‍💻 Development
 
 * [[Development]]
 * [[Building]]
 * [[Contributing]]
 
-### 📦 Project
+## 📦 Project
 
 * [[Releases]]
 * [[Changelog]]
@@ -31,5 +31,7 @@
 
 ---
 
-**Mouse Saver**
+### Mouse Saver
+
 *Keep your cursor where it belongs.*
+
